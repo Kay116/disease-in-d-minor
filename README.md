@@ -2,6 +2,8 @@
 
 > One changed amino acid, one changed note. Hear the difference.
 
+> **Project origin:** Mutant Melody is an independent extension of a protein-sonification project I worked on during the Antibody Engineers Hackathon. I expanded the original concept into an interactive web application for comparing, visualizing, and listening to healthy and mutated protein sequences.
+
 An interactive, browser-based demo that turns four well-known protein
 mutations into short melodies, so a non-specialist can *hear* the
 difference between a healthy and a mutant sequence. Each amino acid is
